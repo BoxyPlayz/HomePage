@@ -33,7 +33,7 @@
 		"eslint-config-preact": "^2.0.0",
 		"jiti": "^2.7.0",
 		"prettier": "^3.8.3",
-		"sharp": "^0.34.5",
+		"sharp": "^0.35.0",
 		"sharp-ico": "^0.1.5",
 		"typescript": "^5.9.3",
 		"typescript-eslint": "^8.60.1",
